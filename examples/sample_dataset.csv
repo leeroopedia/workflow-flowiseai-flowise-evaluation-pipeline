@@ -1,0 +1,6 @@
+input,expected_output
+"What is Python?","Python is a high-level, interpreted programming language known for its readability and versatility."
+"What is machine learning?","Machine learning is a subset of artificial intelligence that enables systems to learn from data and improve from experience."
+"Explain REST APIs","REST APIs are a set of architectural constraints for building web services that use HTTP methods to access and manipulate resources."
+"What is Docker?","Docker is a platform for developing, shipping, and running applications in isolated containers."
+"What is a neural network?","A neural network is a computing system inspired by biological neural networks, consisting of interconnected nodes that process information."

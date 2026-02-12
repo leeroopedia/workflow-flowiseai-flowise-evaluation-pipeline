@@ -1,0 +1,30 @@
+# Flowise Evaluation Pipeline - Default Configuration
+#
+# Connection settings for the Flowise instance.
+# Override with environment variables FLOWISE_BASE_URL and FLOWISE_API_KEY.
+
+flowise:
+  base_url: "http://localhost:3000"
+  api_key: ""  # Set via FLOWISE_API_KEY env var
+
+# Dataset defaults
+dataset:
+  name: "evaluation-dataset"
+  description: "Default evaluation dataset"
+
+# Evaluation defaults
+evaluation:
+  name: "evaluation-run"
+  dataset_as_one_conversation: false
+
+# LLM grading (optional)
+llm_grading:
+  enabled: false
+  llm: ""           # e.g. "chatOpenAI"
+  model: ""          # e.g. "gpt-4"
+  credential_id: ""  # Flowise credential ID for the grading LLM
+
+# Output settings
+output:
+  format: "table"   # "table", "json", or "csv"
+  directory: "output"
